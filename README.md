@@ -1,8 +1,11 @@
 # DevOps-Tools
 > "Automate, integrate, and deliver better software! 🚀 "
-> ## 🔧 Git ![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)
-> ### Purpose Git is a **version control system** used to track changes in source code.
-> ### Official Website [Git Official Website](https://git-scm.com/)
+> ## 🔧 Git
+> ![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)
+> ### Purpose
+> Git is a **version control system** used to track changes in source code.
+> ### Official Website
+> [Git Official Website](https://git-scm.com/)
 > ### Common Command
 > ```bash
 > git clone https://github.com/user/repository.git
