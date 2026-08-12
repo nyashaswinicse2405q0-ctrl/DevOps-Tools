@@ -20,7 +20,8 @@
 > ```bash
 > docker run hello-world
 > ```
-> ## ⚙ Jenkins ![Jenkins](https://img.shields.io/badge/Jenkins-D24939?logo=jenkins&logoColor=white)
+> ## ⚙ Jenkins
+> ![Jenkins](https://img.shields.io/badge/Jenkins-D24939?logo=jenkins&logoColor=white)
 > ### Purpose
 > Jenkins is an automation server used for **Continuous Integration and Continuous Delivery**.
 > ### Official Website
